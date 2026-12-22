@@ -10,17 +10,18 @@ Indie developer based in Turkey building native iOS/SwiftUI, Flutter, and Go/Pos
 - **[Surewell](https://surewell.app)** ([Free Scam Checker](https://surewell.app/tools/scam-checker)) — Calm, privacy-first daily "I'm OK" check-in app for aging parents living independently: no indoor cameras, no constant GPS tracking, gentle routine confirmation for adult children, plus a client-side scam-message helper (iOS & Android).
 - **[Locksquad](https://locksquad.app)** ([App Store](https://apps.apple.com/app/id6833144113)) — Social iOS Screen Time accountability built on Apple `FamilyControls`: friends hold your unblock key, bedtime locks, and push-up / photo-proof unlock challenges.
 
-## Open Datasets (CC-BY-4.0 / Kaggle)
-
-- **[Expat & Government Forms Index — 631 Bilingual Guides](https://www.kaggle.com/datasets/leonvarga/expat-and-government-forms-index-631-guides)** ([GitHub](https://github.com/leonvarga-dev/expat-government-forms-index) · [Live Guides](https://formise.app/forms)) — Structured CSV/JSONL catalog of 631 public immigration, tax, visa, and civil forms across the US, Japan, Germany, Spain, France, and more.
-- **[CEFR 39-Language Graded Reading Samples (A1–C1)](https://www.kaggle.com/datasets/leonvarga/cefr-39-language-reading-samples-a1-c1)** ([Live Web Reader](https://contextcat.app/read)) — 118 parallel Episode-1 graded mystery excerpts and metadata across 39 languages calibrated to CEFR A1–C1.
-
 ## Open-Source Projects (MIT)
 
+- **[`pdf-redaction-audit`](https://github.com/leonvarga-dev/pdf-redaction-audit)** — Zero-dependency Python & Node.js CLI and library to audit PDF files locally for leaky black-box redactions over still-extractable text streams (never prints PII to stdout by default; pairs with [Formise's zero-upload PDF redactor](https://formise.app/tools/redact-pdf)).
 - **[`formise-pdf-mcp`](https://github.com/leonvarga-dev/formise-pdf-mcp)** — Zero-dependency Node.js MCP server & CLI to audit PDF redaction leaks (`FlateDecode` SSN/TCKN/CPF detection), Dynamic-XFA headers, and portal size limits locally.
 - **[`formise-chrome-extension`](https://github.com/leonvarga-dev/formise-chrome-extension)** — Manifest V3 Chrome extension for instant Dynamic-XFA PDF detection and quick access to zero-upload local PDF tools.
 - **[`contextcat-stories-mcp`](https://github.com/leonvarga-dev/contextcat-stories-mcp)** — Zero-dependency MCP server indexing free Episode-1 interactive stories across 39 languages for [ContextCat](https://contextcat.app/read).
 - **[`contextcat-chrome-extension`](https://github.com/leonvarga-dev/contextcat-chrome-extension)** — Manifest V3 Chrome extension for reading graded mystery stories in 39 languages.
+
+## Open Datasets (CC-BY-4.0 / Kaggle)
+
+- **[Expat & Government Forms Index — 631 Bilingual Guides](https://www.kaggle.com/datasets/leonvarga/expat-and-government-forms-index-631-guides)** ([GitHub](https://github.com/leonvarga-dev/expat-government-forms-index) · [Live Guides](https://formise.app/forms)) — Structured CSV/JSONL catalog of 631 public immigration, tax, visa, and civil forms across the US, Japan, Germany, Spain, France, and more.
+- **[CEFR 39-Language Graded Reading Samples (A1–C1)](https://www.kaggle.com/datasets/leonvarga/cefr-39-language-reading-samples-a1-c1)** ([GitHub](https://github.com/leonvarga-dev/cefr-39-language-reading-samples) · [Live Web Reader](https://contextcat.app/read)) — 118 parallel Episode-1 graded mystery excerpts and metadata across 39 languages calibrated to CEFR A1–C1.
 
 ## Writing & Links
 
